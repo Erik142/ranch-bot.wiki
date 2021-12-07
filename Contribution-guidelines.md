@@ -1,4 +1,4 @@
-# Contribution guidelines
+# To contribute to the project
 
 Contributions to the project are welcome, given that they follow some general guidelines.
 
