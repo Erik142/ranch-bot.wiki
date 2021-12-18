@@ -8,4 +8,4 @@ Newly added files should follow the naming scheme/conventions and be put in the 
 
 The rough project structure looks the following way:
 
-![Project structure](https://github.com/Erik142/ranch-bot/blob/0.4-update-documentation/docs/wiki/img/ranch-bot-project-structure.bmp?raw=true)
+![Project structure](https://github.com/Erik142/ranch-bot/blob/master/docs/wiki/img/ranch-bot-project-structure.bmp?raw=true)
