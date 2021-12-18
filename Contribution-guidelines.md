@@ -6,6 +6,4 @@ GitHub issues are used as tasks for the project. This means that only contributi
 
 Newly added files should follow the naming scheme/conventions and be put in the correct directory according to the project structure given below. All added/modified code should be tested as much as possible. We are aiming to have at least 85% code coverage from unit tests. That also means that the code has to be designed in a way that makes it easily testable. In general, try to divide the code into smaller pieces, and test each piece by itself.
 
-The rough project structure looks the following way:
-
-![Project structure](https://github.com/Erik142/ranch-bot/blob/master/docs/wiki/img/ranch-bot-project-structure.bmp?raw=true)
+The rough project structure can be found here: [Project structure](https://raw.githubusercontent.com/Erik142/ranch-bot/master/docs/wiki/img/ranch-bot-project-structure.bmp)
